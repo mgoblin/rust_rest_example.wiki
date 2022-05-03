@@ -1,6 +1,7 @@
 # Rust for REST
 ## Motivation
 Disclaimer: All of the following are my biased personal opinion.
+
 More the 15 years i was using java as primary language for job and pet projects. 
 Java is a mainstream object oriented compiled language with rich set of features and strong typing. Spring Boot is an amazing every day tool and i love it. 
 
