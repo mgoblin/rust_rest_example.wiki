@@ -2,12 +2,15 @@
 ## Motivation
 **Disclaimer: All of the following are my biased personal opinion.**
 
+**Well known**
 More than 15 years I has been using Java as primary language for job and pet projects. 
 Java is a mainstream object oriented compiled language with rich set of features and strong typing. Spring Boot is an amazing every day tool and i love it. 
 
 Scala (especially Scala 3) is an excellent strong typing language. It naturally mixes object oriented and functional paradigms. But nowadays Scala doesn`t have mature and simple frameworks for regular programming tasks (REST microservices, database CRUD and etc).
 
-Python is a dynamically typed interpret language. Python shines in the niche of rapid prototyping. 
+Python is a dynamically typed interpret language. Python shines in the niche of rapid prototyping. But low runtime performance and dynamic typing not the good if you developing enterprise software.
+
+**New kids on the block: Golang and Rust**
 
 ## Starting the journey
 One of the paths to learn new language or technology is to implement some application.
