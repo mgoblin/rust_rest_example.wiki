@@ -12,6 +12,7 @@ Scala (especially Scala 3) is an excellent strong typing language. It naturally 
 Python is a dynamically typed interpret language. Python shines in the niche of rapid prototyping. But low runtime performance and dynamic typing not the good if you developing enterprise software.
 
 **New kids on the block: Golang and Rust**
+
 Golang. Simple, noisy syntax. Decentralized library repositories.
 
 ## Starting the journey
