@@ -7,7 +7,7 @@ Java is a mainstream object oriented compiled language with rich set of features
 
 Scala (especially Scala 3) is an excellent strong typing language. It naturally mix object oriented and functional paradigms. But at this time Scala has not mature and simple for use frameworks for regular programming tasks (REST microservices, database CRUD and etc).
 
-Python is a dynamically typed interpret language. 
+Python is a dynamically typed interpret language. Python shines in the niche of rapid prototyping. 
 
 ## Starting the journey
 One of the paths to learn new language or technology is to implement some application.
