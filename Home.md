@@ -22,9 +22,11 @@ One of the paths to learn new language or technology is to implement some applic
 
 I will try to implement Rest service application around Postrgres DB table users on Linux.
 When evaluate a new technology I prefer incremental approach:
-1. Setup compiler, IDE, DB and so on. Run "hello world"
+1. Setup development environment: compiler, IDE, DB and so on. Run "hello world"
 2. Grasp the language basics. Structure of application, data types,decomposition, reuse, and dealing with complexity.
-3. Define requirements
+3. Define basic functional requirements.
+4. Choose frameworks and libraries
+5. Start to implements application as a series of steps from "it seems to work" to enterprise ready level 
 
 
 ### Setup development environment
