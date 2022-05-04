@@ -38,7 +38,9 @@ Thats all.
 Create new project. In linux terminal run 
 
 `cargo new rust_rest_example` 
+
 `cd rust_rest_example`
+
 `cargo run`
 
 
