@@ -1,7 +1,7 @@
 **Disclaimer: All of the following are my biased personal opinion.**
 
-#Basic primitive types
+# Basic primitive types
 
-#Immutability and references
+# Immutability and references
 
-#Strings and slicing 
+# Strings and slicing 
