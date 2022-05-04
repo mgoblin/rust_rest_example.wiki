@@ -19,3 +19,7 @@ Rust. Compilation to native binaries. Centralized library repository. No GC. Com
 
 ## Starting the journey
 One of the paths to learn new language or technology is to implement some application.
+
+I will try to implement Rest service application around Postrgres DB table users on Linux.
+
+### Setup software
