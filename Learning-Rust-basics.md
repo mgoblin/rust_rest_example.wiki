@@ -10,8 +10,7 @@ Next sections contains my thoughts and notes about Rust language and library des
 # Basic primitive types
 Signed and unsigned integers in Rust is a good idea. Thanx to Rust language designers.
 
-Floating point values has some pitfalls with precision
-
+Floating point values has some pitfalls with precision.
 `assert!(0.1 + 0.2 == 0.3)`returns false
 
 # Immutability and references
