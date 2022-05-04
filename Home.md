@@ -15,7 +15,7 @@ Python is a dynamically typed interpret language. Python shines in the niche of 
 
 Golang. Simple, noisy syntax. Decentralized library repositories. Defer, embedded in language data structures and "magical" functions like make. And interfaces hmm. Thanx, next time.
 
-Rust.
+Rust. Compilation to native binaries. Centralized library repository. No GC. Compact syntax. Ok, lets try.
 
 ## Starting the journey
 One of the paths to learn new language or technology is to implement some application.
