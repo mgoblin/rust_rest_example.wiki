@@ -27,4 +27,4 @@ When evaluate a new technology I prefer incremental approach:
 3. Define requirements
 
 
-### Setup software
+### Setup development environment
