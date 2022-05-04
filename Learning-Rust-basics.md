@@ -11,7 +11,8 @@ Next sections contains my thoughts and notes about Rust language and library des
 Signed and unsigned integers in Rust is a good idea. Thanx to Rust language designers.
 
 Floating point values has some pitfalls with precision.
-`assert!(0.1 + 0.2 == 0.3)`returns false
+`assert!(0.1 + 0.2 == 0.3)`returns false. If printing addition result `println!("{}", 0.1 + 0.2);` the reason becomes clear: 0.30000000000000004
+ 
 
 # Immutability and references
 
