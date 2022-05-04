@@ -35,6 +35,8 @@ Install via package manager Rust, Cargo (Rust dependecy management and build too
 Next steps are to install Postgres and DBeaver (GUI tool for Postgre).
 Thats all.
 
-Create new project. In linux terminal run `cargo new rust_rest_example` 
+Create new project. In linux terminal run 
+
+`cargo new rust_rest_example` 
 
 
