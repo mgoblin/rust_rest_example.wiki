@@ -43,5 +43,9 @@ Create new project. In linux terminal run
 
 `cargo run`
 
-After all you can see "Hello wold" in console. And you can see main.rs in src folder with obvious code. 
+After all you can see "Hello wold" in console. And you can see main.rs in src folder with obvious code:
+
+`fn main() {
+    println!("Hello, world!");
+}` 
 
