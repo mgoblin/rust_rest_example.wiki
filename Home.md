@@ -29,4 +29,10 @@ When evaluate a new technology I prefer incremental approach:
 5. Start to implements application as a series of steps from "it seems to work" to enterprise ready level 
 
 
-### Setup development environment
+## Setup development environment
+I use Manjaro Linux. 
+Install via package manager Rust, Cargo (Rust dependecy management and build tool), IntelliJ IDEA with Rust plugin.
+Next steps are to install Postgres and DBeaver (GUI tool for Postgre).
+Thats all.
+
+
