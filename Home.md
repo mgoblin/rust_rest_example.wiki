@@ -1,5 +1,5 @@
 # Rust for REST
-## Motivation
+## Motivation (you can skip it)
 **Disclaimer: All of the following are my biased personal opinion.**
 
 **Well known langs**
@@ -21,5 +21,10 @@ Rust. Compilation to native binaries. Centralized library repository. No GC. Com
 One of the paths to learn new language or technology is to implement some application.
 
 I will try to implement Rest service application around Postrgres DB table users on Linux.
+When evaluate a new technology I prefer incremental approach:
+1. Setup compiler, IDE, DB and so on. Run "hello world"
+2. Grasp the language basics. Structure of application, data types,decomposition, reuse, and dealing with Complexity.
+3. Define requirements
+
 
 ### Setup software
