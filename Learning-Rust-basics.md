@@ -1,5 +1,7 @@
 **Disclaimer: All of the following are my biased personal opinion.**
 
+Next sections are my thoughts about Rust language and library design.
+
 # Learning resources
 [Official Rust language docs](https://doc.rust-lang.org/book/title-page.html)
 
