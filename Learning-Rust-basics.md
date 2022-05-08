@@ -1,6 +1,6 @@
 **Disclaimer: All of the following are my biased personal opinion.**
 
-Next sections contains my thoughts and notes about Rust language and library design.
+Next sections contains my thoughts and notes about Rust language and std library design.
 
 # Learning resources
 [Official Rust language docs](https://doc.rust-lang.org/book/title-page.html)
@@ -15,5 +15,9 @@ Floating point values has some pitfalls with precision.
  
 
 # Immutability and references
+Mutable/Immutable variables are good parts of the language. No problems with this concept if you have experience with Scala.
+References are more complex.
 
-# Strings and slicing 
+# Strings and slicing
+
+# Error handling
