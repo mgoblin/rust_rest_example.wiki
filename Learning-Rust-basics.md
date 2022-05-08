@@ -81,3 +81,6 @@ Its seems no concept of eq by value and eq by ref. Both x1 and x2 are equals and
 String literals, String type and &str. Its annoying and seems overcomplicated. 
 
 # Error handling
+There are no exceptions in the Rust language. Result type is core building block to return ok or error. 
+
+# Summary
