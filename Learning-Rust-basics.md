@@ -75,7 +75,7 @@ And finally equality...
   `println!("{}", r1 == r2);`
 `}`
 
-
+Its seems not concept eq by value and eq by ref as a java. Both x1 and x2 are equals and r1 and r2 are equals too.
 
 # Strings and slicing
 
