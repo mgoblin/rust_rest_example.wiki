@@ -28,6 +28,30 @@ References are more complex. The simple part is deref
 
 42 
 
+More complex part is a mutable reference and funtions call. You can modify values via mutable references inside function and this changes are visible outside function. This side effects make function not pure. But you can explicitly declare mutable reference.
+
+`fn main() {`
+
+  `let mut x = 42;`
+
+  `let r = &mut x;`
+  
+  `func1(r);`
+
+  `println!("{}", r);`
+
+`}`
+
+`fn func1(a:&mut u32) {`
+
+    `*a = *a + 1;`
+
+    `println!("a = {}", a);`
+
+`}`
+
+
+
 # Strings and slicing
 
 # Error handling
