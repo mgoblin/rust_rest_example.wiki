@@ -32,13 +32,13 @@ More complex part is a mutable reference and funtions call. You can modify value
 
 `fn main() {`
 
-  `let mut x = 42;`
+`  let mut x = 42;`
 
-  `let r = &mut x;`
+`  let r = &mut x;`
   
-  `func1(r);`
+`  func1(r);`
 
-  `println!("{}", r);`
+`  println!("{}", r);`
 
 `}`
 
@@ -48,6 +48,31 @@ More complex part is a mutable reference and funtions call. You can modify value
 
     `println!("a = {}", a);`
 
+`}`
+
+And finally equality... 
+
+`#[derive(PartialEq)]`
+
+`struct X {`
+
+    `y: u32,`
+
+`}`
+
+`fn main() {`
+
+  `let x1 = X {y: 1};`
+
+  `let x2 = X {y: 1};`
+
+  `let r1 = &x1;`
+
+  `let r2 = &x2;`
+  
+  `println!("{}", x1 == x2);`
+
+  `println!("{}", r1 == r2);`
 `}`
 
 
