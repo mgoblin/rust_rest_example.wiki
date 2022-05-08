@@ -18,7 +18,15 @@ This is not surprise for Java developers familiar with float data type.
 
 # Immutability and references
 Mutable/Immutable variables are good parts of the language. No problems with this concept if you have experience with Scala.
-References are more complex.
+
+References are more complex. The simple part is deref 
+
+`let x = 42;`  
+`let r = &x;`
+
+`println!("{}", r);`
+
+42 
 
 # Strings and slicing
 
