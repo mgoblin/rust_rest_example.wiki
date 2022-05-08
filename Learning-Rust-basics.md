@@ -78,5 +78,6 @@ And finally equality...
 Its seems no concept of eq by value and eq by ref. Both x1 and x2 are equals and r1 and r2 are equals too.
 
 # Strings and slicing
+String literals, String type and &str. Its annoying and seems overcomplicated. 
 
 # Error handling
