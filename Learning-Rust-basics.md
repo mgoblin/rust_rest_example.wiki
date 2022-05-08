@@ -85,4 +85,14 @@ There are no exceptions in the Rust language.
 Panic macro is for unrecoverable errors. Result type is core building block to return ok or error for recoverable errors. Its seems to be good language designers decision.
 
 # Summary
-Rust core gives the impression of a well-designed programming language with few pain points. let's keep diving.
+Rust core gives the impression of a well-designed programming language with few pain points: 
+* no tail recursion
+* strings are not so simple
+* floats precision.
+
+Areas for exploration are
+* macro 
+* attributes [#] (or may be annotations in java terminology) 
+* derive and Eq, PartialEq and so on
+
+let's keep diving.
