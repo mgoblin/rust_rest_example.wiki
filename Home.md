@@ -18,7 +18,7 @@ Golang. Simple, noisy syntax. Decentralized library repositories. Defer, embedde
 Rust. Compilation to native binaries. Centralized library repository. No GC. Compact syntax. Ok, lets try.
 
 ## Starting the journey
-One of the paths to learn new language or technology is to implement some application.
+One of the paths to learn new language or technology is to implement some application from scratch.
 
 I will try to implement Rest service application around Postrgres DB table users on Linux.
 When evaluate a new technology I prefer incremental approach:
