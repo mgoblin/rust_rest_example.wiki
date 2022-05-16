@@ -81,5 +81,7 @@ fn say_hello(name: &str) -> String {
         }    
     };
     format!("Hello {}", dear_name())
-```rust
+```
+
+# Functions and closures as arguments
 
