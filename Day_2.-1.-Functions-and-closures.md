@@ -15,6 +15,16 @@ fn say_hello(name: &str) -> String {
     return format!("Hello {}", name)
 }
 ```
+# Closures
+Closure is an anonymous function (function without name). Unlike functions, closures can capture values from the scope in which they’re defined.
+Closures in Rust has special syntax
+```rust
+let f3 = |name: &str| {
+  format!("Good day {}", name)
+};
+...
+println!("{}", f3("Alex"));
+```
 
 ```rust
 fn say_hello(name: &str) -> String {
