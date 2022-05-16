@@ -21,5 +21,28 @@ fn say_hello(name: &str) -> String {
     return format!("Hello {}", name);
 }
 ```
+
+## Known Limitations
+Functions in Rust has limitations
+* No tail recursion optimization (Scala has)
+* No varags 
+
 ## Inner functions
+```rust
+fn say_hello(name: &str) -> String {
+    fn dear(name: &str) -> String {
+        const GREETING: &str = "Dear ";
+        const DEARS: [&str; 2] = ["mike", "alex"];
+        let lname = &name.to_lowercase()[..];
+        if DEARS.contains(&lname) {
+            let mut greeting: String = String::from(GREETING);
+            greeting.push_str(name);
+            greeting
+        } else {
+            name.to_string() 
+        }    
+    }
+    format!("Hello {}", dear(name))
+}
+```
 
