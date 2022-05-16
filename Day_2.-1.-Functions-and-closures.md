@@ -65,5 +65,21 @@ let f3 = |name: &str| {
 ...
 println!("{}", f3("Alex"));
 ```
-
+Previous say_hello with inner function can be rewrite using clousures. Closure dear_name see name argument of parent function.
+```rust
+fn say_hello(name: &str) -> String {
+    let dear_name =  || -> String {
+        const GREETING: &str = "Dear ";
+        const DEARS: [&str; 2] = ["mike", "alex"];
+        let lname = &name.to_lowercase()[..];
+        if DEARS.contains(&lname) {
+            let mut greeting: String = String::from(GREETING);
+            greeting.push_str(name);
+            greeting
+        } else {
+            name.to_string() 
+        }    
+    };
+    format!("Hello {}", dear_name())
+```rust
 
