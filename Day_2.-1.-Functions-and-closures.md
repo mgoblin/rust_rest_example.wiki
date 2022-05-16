@@ -1,3 +1,6 @@
+# Funtions
+## Declaration
+
 Functions are declared using keyword fn <function_name>(<function args>) -> <return type>
 ```rust
 fn say_hello(name: &str) -> String {
