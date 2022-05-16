@@ -83,5 +83,9 @@ fn say_hello(name: &str) -> String {
     format!("Hello {}", dear_name())
 ```
 
-# Functions and closures as arguments
+# Functional programming basics
+
+## Functions and closures as arguments
+
+## Functions and closures as return type
 
