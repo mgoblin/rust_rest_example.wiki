@@ -28,7 +28,7 @@ Functions in Rust has limitations
 * No varags 
 
 ## Inner functions
-Rust enables declare and call functions inside functions.
+Rust enables to declare and call functions inside functions.
 ```rust
 fn say_hello(name: &str) -> String {
     fn dear(name: &str) -> String {
@@ -46,4 +46,14 @@ fn say_hello(name: &str) -> String {
     format!("Hello {}", dear(name))
 }
 ```
+
+## Functions as variables
+Variables can have function as value
+```rust
+let f = say_hello; // f has value fn (&str) -> String
+...
+
+println!("{}", f("John"));
+``` 
+
 
