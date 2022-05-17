@@ -157,5 +157,21 @@ fn main() {
   println!("{}", u);
 ```
 
+Predicate can be declared as inner funtion (for example in main function body).
+
+You can use closure as function argument. Closure can't capture extenal variables.
+
+```rust
+let nu3 = underscore_unknown_chars(
+  s, 
+  '_', 
+  |x| {
+    let chars = ['m', 'e'];
+    let lx = &x.to_ascii_lowercase();
+    chars.contains(lx)
+  }
+);
+```
+
 ## Functions and closures as return type
 
