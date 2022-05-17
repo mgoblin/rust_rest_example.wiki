@@ -175,6 +175,23 @@ let nu3 = underscore_unknown_chars(
 
 In this case closure has limitation. It can't capture extenal variables.This limitation can be overcome, but need using dyn trait calls. Now its outscope.
 
-## Functions and closures as return type
+## Functions and closures as return type. Currying.
+```rust
+fn add(x: u32, y: u32) -> u32 {
+    x + y
+}
+
+fn add_curried(x: u32) -> impl Fn(u32) -> u32 {
+    move |y: u32| x + y
+}
+
+fn main() {
+  assert!(add(1, 2) == 3);  
+  assert!(add_curried(1)(2) == 3);
+
+  let add_3_to = add_curried(3);
+  assert!(add_3_to(5) == 8);
+}
+```
 
 ## Function composition
