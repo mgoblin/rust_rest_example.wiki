@@ -214,7 +214,11 @@ fn add_curried(x: u32) -> impl Fn(u32) -> u32 {
     |y: u32| x + y
 }
 ```
-
-
-
+And see the error
+```
+|y: u32| x + y
+  |     -------- ^ borrowed value does not live long enough
+  |     |
+  |     value captured here
+```
 ## Function composition
