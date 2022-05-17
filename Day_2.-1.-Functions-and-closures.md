@@ -255,3 +255,4 @@ assert!(multiply_and_add_2(5) == 12);
 ```
 
 # Summary
+Rust has basic functional programming capabilities. Not so obvious as Scala, but good enough.
