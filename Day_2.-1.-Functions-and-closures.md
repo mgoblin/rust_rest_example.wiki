@@ -182,7 +182,7 @@ fn add(x: u32, y: u32) -> u32 {
 }
 
 fn add_curried(x: u32) -> impl Fn(u32) -> u32 {
-    move |y: u32| x + y
+    move |y: u32| add(x, y)
 }
 
 fn main() {
@@ -229,4 +229,29 @@ fn add_curried(x: u32) -> impl Fn(u32) -> u32 {
 }
 ```
 
+And the last step: call function add inside closure
+```rust
+fn add_curried(x: u32) -> impl Fn(u32) -> u32 {
+    move |y: u32| add(x, y)
+}
+``` 
+
 ## Function composition
+```rust
+fn compose<A, B, C, G, F>(f: F, g: G) -> impl Fn(A) -> C
+where
+    F: Fn(A) -> B,
+    G: Fn(B) -> C,
+{
+    move |x| g(f(x))
+}
+```
+This code use generics. Generics described in the next sections. But its readable and uderstandable.
+
+Use compose like below:
+```rust
+let multiply_and_add_2 = compose(|x| x * 2, |x| x + 2);
+assert!(multiply_and_add_2(5) == 12);
+```
+
+# Summary
