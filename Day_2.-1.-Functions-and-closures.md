@@ -220,5 +220,13 @@ And see the error
   |     -------- ^ borrowed value does not live long enough
   |     |
   |     value captured here
+
 ```
+Here we need move keyword. Move converts any variables captured by reference or mutable reference to variables captured by value.
+```rust
+fn add_curried(x: u32) -> impl Fn(u32) -> u32 {
+    move |y: u32| x + y
+}
+```
+
 ## Function composition
