@@ -147,14 +147,14 @@ We can declare function and than transfer as an argument of  underscore_unknown_
 fn always_undersore(_x: &char) -> bool {false}
 
 ...
-
-let s = "Mike";
-let u = underscore_unknown_chars(
-  s, 
-  '_', 
-  always_undersore
-);
-println!("{}", u);
+fn main() {
+  let s = "Mike";
+  let u = underscore_unknown_chars(
+    s, 
+    '_', 
+    always_undersore
+  );
+  println!("{}", u);
 ```
 
 ## Functions and closures as return type
