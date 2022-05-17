@@ -200,11 +200,20 @@ BiFunction add(x, y) curried to add(x)(y).
 
 Ok. How to do this in Rust?
 
-First: how to declare that function return function? The function in Rust has a type trait Fn.  
+First step: how to declare that function return function? The function in Rust has a type trait Fn.  
 ```rust
 fn add_curried(x: u32) -> impl Fn(u32) -> u32
 ``` 
-Declare return type as impl Fn(u32) -> 32 than means 'function retrun implementation of function with u32 argument and u32 return type'
+Declare return type as impl Fn(u32) -> 32 than means 'function retrun implementation of function with u32 argument and u32 return type'.
+Next step: function implementation.
+
+Try to return closure than capture x value from add curried argument and have second operand as its own argument. 
+
+```rust
+fn add_curried(x: u32) -> impl Fn(u32) -> u32 {
+    |y: u32| x + y
+}
+```
 
 
 
