@@ -86,6 +86,54 @@ fn say_hello(name: &str) -> String {
 # Functional programming basics
 
 ## Functions and closures as arguments
+```rust
+fn underscore_unknown_chars(s: &str, uchar: char, predicate: fn(&char) -> bool) -> String {
+    let mut result = String::from("");
+    for c in s.chars() {
+      let maybe_underscored = format!(" {} ", if predicate(&c) {c} else {uchar});
+      result.push_str(&maybe_underscored);       
+    }
+    result
+}
+
+fn always_undersore(_x: &char) -> bool {false}
+
+fn main() {
+    let s = "Mike";
+    let u = underscore_unknown_chars(
+        s, 
+        '_', 
+        always_undersore
+    );
+    println!("{}", u);
+
+    fn always_no_undersore(_x: &char) -> bool {true}
+    let nu = underscore_unknown_chars(
+        s, 
+        '?', 
+        always_no_undersore
+    );
+    println!("{}", nu);
+
+    let nu2 = underscore_unknown_chars(
+        s, 
+        '_', 
+        |_x| {true}
+    );
+    println!("{}", nu2);
+
+    let nu3 = underscore_unknown_chars(
+        s, 
+        '_', 
+        |x| {
+            let chars = ['m', 'e'];
+            let lx = &x.to_ascii_lowercase();
+            chars.contains(lx)
+        }
+    );
+    println!("{}", nu3);
+}
+```
 
 ## Functions and closures as return type
 
