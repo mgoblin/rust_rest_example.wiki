@@ -134,6 +134,10 @@ fn main() {
     println!("{}", nu3);
 }
 ```
+Function underscore_unknown_chars replace chars in input string to 'underscore' chars.
+First argument is input string (slice). Second argument is underscore char and the last argument is a predicate function.
+
+Predicate function has one char argument and should retrun true if  
 
 ## Functions and closures as return type
 
