@@ -159,7 +159,7 @@ fn main() {
 
 Predicate can be declared as inner funtion (for example in main function body).
 
-You can use closure as function argument. In this case closure can't capture extenal variables.
+You can use closure as function argument. 
 
 ```rust
 let nu3 = underscore_unknown_chars(
@@ -173,5 +173,8 @@ let nu3 = underscore_unknown_chars(
 );
 ```
 
+In this case closure has limitation. It can't capture extenal variables.This limitation can be overcome, but need using dyn trait calls. Now its outscope.
+
 ## Functions and closures as return type
 
+## Function composition
