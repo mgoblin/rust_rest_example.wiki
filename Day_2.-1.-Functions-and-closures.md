@@ -193,5 +193,12 @@ fn main() {
   assert!(add_3_to(5) == 8);
 }
 ```
+Start with simple implementation of add function: x + y. No functions as return type. 
+We want to curring this function. Currying is multi argument function transformation to functions with one argument that returns a function with remaining args and so on.
+
+BiFunction add(x, y) curried to add(x)(y).
+
+Ok. How to do this in Rust?
+  
 
 ## Function composition
