@@ -141,7 +141,7 @@ Predicate function has one char argument and should retrun false if char should 
 
 Function underscore_unknown_chars iterate input string s chars using for. For each input string char predicate calls and maybe_underscored variable fills char or underscore char depending of predicate function return value.
 
-Chars accumulate in result string. 
+Chars accumulates in result string. 
 
 ## Functions and closures as return type
 
