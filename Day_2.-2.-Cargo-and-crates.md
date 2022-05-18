@@ -37,6 +37,8 @@ edition = "2021"
 
 
 ## Manage dependencies
+Community-provided libraries placed in [crates.io](https://crates.io/). crates.io for Rust ecosystem is like maven central for Java.
+ 
 
 ## Cargo workspaces
 Some times you need split up code on multiple parts. 
