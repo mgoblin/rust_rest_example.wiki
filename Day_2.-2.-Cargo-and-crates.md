@@ -45,5 +45,11 @@ To add a new library (dependency) for example json:
 json = "0.12.4"
 ```
 'json' is a name of lib from crates.io and 0.12.4 is json lib version
+
+Libraries has features that can be enabled or disabled. In this case dependency looks like below
+```
+serde = { version = "1", features = ["derive"] }
+``` 
+ 
 ## Cargo workspaces
 Some times you need split up code on multiple parts. 
