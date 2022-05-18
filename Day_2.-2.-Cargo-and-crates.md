@@ -39,6 +39,11 @@ edition = "2021"
 ## Manage dependencies
 Community-provided libraries placed in [crates.io](https://crates.io/). crates.io for Rust ecosystem is like maven central for Java.
  
-
+To add a new library (dependency) for example json:
+```
+[dependencies]
+json = "0.12.4"
+```
+'json' is a name of lib from crates.io and 0.12.4 is json lib version
 ## Cargo workspaces
 Some times you need split up code on multiple parts. 
