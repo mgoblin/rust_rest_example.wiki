@@ -119,6 +119,12 @@ fn main() {
 }
 ```
 
+Output is like below
+```
+String1 String2 String_literal String1 String1
+String1 and new part String1 and new part
+```
+
 # Summary
 Rust core gives the impression of a well-designed programming language with few pain points: 
 * strings are not so simple
