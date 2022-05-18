@@ -4,7 +4,7 @@ This is convenient tool for create and build rust applications.
 
 I highly recommend reading [Hello Cargo](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html)
 
-## Files structure of Cargo project
+## Structure of Cargo project
 ```
 src <- root of source files
   ..
@@ -16,6 +16,25 @@ target <- build process artifacts. auto generated.
 Cargo.toml <- describe package, dependencies and so on.
 Cargo.lock <- auto generated file. This ensures that all crates are using the same version of all dependencies.
 ```
+
+Cargo.toml content 
+```
+[package]
+name = "day2_1_functions_clousures"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+```
+[package] - program description block 
+* name - name of compiled executable file (binary)
+* version - version of binary
+* edition - Rust language edition 
+
+[dependencies] - here you can place your code dependencies (other packages)
+
 
 ## Manage dependencies
 
