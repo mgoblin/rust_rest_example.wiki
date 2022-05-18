@@ -99,7 +99,7 @@ Create enum variable like this.
 ```
 
 # Strings and slicing
-String literals, String type and &str. Its annoying and seems overcomplicated. 
+String literals, String type and &str. Its a little annoying and seems overcomplicated. 
 ```rust
 fn main() {
     let mut string1: String = "String1".to_string();
