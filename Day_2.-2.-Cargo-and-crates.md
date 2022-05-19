@@ -65,3 +65,4 @@ root folder
     src
     Cargo.toml <- ws1 package and dependencies description
 ```
+See github repository structure.
