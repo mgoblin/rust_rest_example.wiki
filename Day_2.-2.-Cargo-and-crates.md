@@ -54,4 +54,14 @@ serde = { version = "1", features = ["derive"] }
 ## Cargo workspaces
 Some times you need split up code on multiple parts. At out case each folder should contains dayX_Y source code.
 
-Cargo have workspaces feature.
+Cargo have workspaces feature. Folder structure looks like below.
+```
+root folder
+  Cargo.toml <- list of workspaces
+  <ws1 folder>
+    src <- source code 
+    Cargo.toml <- ws1 package and dependencies description
+  <wsN folder>
+    src
+    Cargo.toml <- ws1 package and dependencies description
+```
