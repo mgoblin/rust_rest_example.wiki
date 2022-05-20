@@ -1,7 +1,7 @@
 # Modules
 
 ## Why?
-When application source code is growing 
+As the application's source code grows, developers need a way to divide it into logical blocks.
 
 ## Module declaration
 
