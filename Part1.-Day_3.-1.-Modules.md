@@ -1,6 +1,7 @@
 # Modules
 
 ## Why?
+When application source code is growing 
 
 ## Module declaration
 
