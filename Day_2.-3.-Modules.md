@@ -4,4 +4,6 @@
 
 ## Module declaration
 
-## use keyword for import module content
+# Module elements visibility
+
+# Using module elements. Keyword use.
