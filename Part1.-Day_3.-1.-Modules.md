@@ -3,7 +3,7 @@
 ## Why?
 As the application's source code grows, developers need a way to divide it into logical blocks. Java (and Scala) has package and import keywords for splitting code. In Java packages hierarchy tied to files and folders. 
 
-Rust similar to Scala 
+Rust similar to Scala. One file can contains declarations of multiple structs, functions and etc. And its logical modules not ties with files so strong as in Java.
 
 ## Module declaration
 
