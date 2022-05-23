@@ -93,5 +93,8 @@ mod pets {
 
 }
 ``` 
+At start of animals module `use super::Greeting` make pets::Greeting usable inside animals.
+
+But trying use any pets or animals elements in main function are unsuccessful.
 
 # Using module elements. Keyword use.
