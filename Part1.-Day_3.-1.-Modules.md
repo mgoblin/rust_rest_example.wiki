@@ -6,6 +6,12 @@ As the application's source code grows, developers need a way to divide it into 
 Rust similar to Scala. One file can contains declarations of multiple structs, functions and etc. And its logical modules not ties with files so strong as in Java.
 
 ## Module declaration
+Rust has keyword mod for module declaration.
+
+```rust
+mod pets {
+}
+```
 
 # Module elements visibility
 
