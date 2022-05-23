@@ -118,4 +118,7 @@ fn main() {
 
 
 # Using module elements. Keyword use.
-pub keyword changes visibility of module elements. But second part of puzzle is declare elements usage.  
+pub keyword changes visibility of module elements. But second part of the puzzle is declare elements usage. 
+[Use keyword details](https://doc.rust-lang.org/book/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html) 
+
+# Separation of code by files
