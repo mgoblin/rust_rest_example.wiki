@@ -49,8 +49,8 @@ mod pets {
     }
 
     trait Greeting {
-        fn greet(&self) -> String {
-            String::from("Silent pet")
+        fn greet(&self) -> String where Self: std::fmt::Display {
+            format!("Silent pet {}", &self)
         }
     }
 }
