@@ -95,6 +95,8 @@ mod pets {
 ``` 
 At start of animals module `use super::Greeting` make pets::Greeting usable inside animals.
 
-But trying use any pets or animals elements in main function are unsuccessful.
+But trying use any pets or animals elements in main function are unsuccessful. Its because outside module and its nested modules all elements are private.
+
+## pub keyword
 
 # Using module elements. Keyword use.
