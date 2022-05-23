@@ -98,5 +98,8 @@ At start of animals module `use super::Greeting` make pets::Greeting usable insi
 But trying use any pets or animals elements in main function are unsuccessful. Its because outside module and its nested modules all elements are private.
 
 ## pub keyword
+[pub keyword detailed description](https://doc.rust-lang.org/reference/visibility-and-privacy.html)
+
+pub keyword enable make element visible outside module.
 
 # Using module elements. Keyword use.
