@@ -127,8 +127,35 @@ Before this time all source code was placed in one file main.rs. For the real wo
 Create folder pets and file mod.rs in a folder.
 ```
 ..
-  pets
-    ..
-    mod.rs
+pets
+  ..
+  mod.rs
 main.rs
+```
+mode.rs is a root file for pets module. Its contents listed below. 
+Note: no mod pet { in a source code. Rust compiler understand that file mod.rs inside pets folder contains pet module. 
+```rust
+use std::fmt::Display;
+
+#[derive(Debug, Clone, Copy, PartialEq, Hash)]
+pub enum Color {
+    Red, Green, Blue
+}
+
+impl Display for Color {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        let color = match &self {
+            Color::Red => "Red",
+            Color::Green => "Green",
+            Color::Blue => "Blue"
+        };
+        write!(f, "{}", color)
+    }
+}
+
+pub trait Greeting {
+    fn greet(&self) -> String {
+        String::from("Silent pet")
+    }
+}
 ```
