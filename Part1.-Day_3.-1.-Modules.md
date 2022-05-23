@@ -122,3 +122,5 @@ pub keyword changes visibility of module elements. But second part of the puzzle
 [Use keyword details](https://doc.rust-lang.org/book/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html) 
 
 # Separation of code by files
+Before this time all source code was placed in one file main.rs. For the real world codebases split source code by files is a "must have".
+
