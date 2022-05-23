@@ -159,3 +159,14 @@ pub trait Greeting {
     }
 }
 ```
+In main.rs add `mod pets;` at first line and `use pets::Color;` at second line. That's all.
+```rust
+mod pets;
+
+use pets::Color;
+
+fn main() {
+    let blue = Color::Blue;
+    println!("Color is {}", blue);
+}
+``` 
