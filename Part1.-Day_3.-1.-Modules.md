@@ -64,6 +64,8 @@ mod pets {
 ...
 
   mod animals {
+        use super::Greeting;
+
         #[derive(Debug, Clone, PartialEq, Hash)]
          struct Dog {
              name: String,
@@ -78,6 +80,12 @@ mod pets {
 
             fn name(&self) -> &str {
                 &self.name[..]
+            }
+        }
+
+        impl Greeting for Dog {
+            fn greet(&self) -> String {
+                String::from("Gaw Gaw")    
             }
         }
 
