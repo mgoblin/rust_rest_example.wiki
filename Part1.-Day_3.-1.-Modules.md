@@ -100,6 +100,21 @@ But trying use any pets or animals elements in main function are unsuccessful. I
 ## pub keyword
 [pub keyword detailed description](https://doc.rust-lang.org/reference/visibility-and-privacy.html)
 
-pub keyword enable make element visible outside module.
+pub keyword enable make element visible outside module. Add pub to Color declaration
+```rust
+mod pets {
+  pub enum Color {
+        Red, Green, Blue
+  }
+...
+}
+
+use pets::Color;
+fn main() {
+  let blue = Color::Blue;
+  println!("{}", blue);
+}
+```
+
 
 # Using module elements. Keyword use.
