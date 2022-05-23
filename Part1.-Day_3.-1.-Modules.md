@@ -55,5 +55,35 @@ mod pets {
     }
 }
 ```
+Module pets declares enum Color, trait Greeting.
+
+Declare sub module animals as below
+
+```rust
+mod pets {
+...
+
+  mod animals {
+        #[derive(Debug, Clone, PartialEq, Hash)]
+         struct Dog {
+             name: String,
+         }
+
+        impl Dog {
+            fn new(name: &str) -> Dog {
+                Dog {
+                    name: String::from(name),
+                }
+            }
+
+            fn name(&self) -> &str {
+                &self.name[..]
+            }
+        }
+
+  }
+
+}
+``` 
 
 # Using module elements. Keyword use.
