@@ -124,3 +124,11 @@ pub keyword changes visibility of module elements. But second part of the puzzle
 # Separation of code by files
 Before this time all source code was placed in one file main.rs. For the real world codebases split source code by files is a "must have".
 
+Create folder pets and file mod.rs in a folder.
+```
+..
+  pets
+    ..
+    mod.rs
+main.rs
+```
