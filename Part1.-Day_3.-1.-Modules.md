@@ -13,6 +13,18 @@ mod pets {
 }
 ```
 
+Modules can be nested.
+
+```rust {
+mod pets {
+  mod animals {
+  }
+
+  mod fish {
+  }
+}
+```
+
 # Module elements visibility
 
 # Using module elements. Keyword use.
