@@ -170,3 +170,36 @@ fn main() {
     println!("Color is {}", blue);
 }
 ``` 
+Try to implements fish module in pets.
+```
+..
+pets
+  ..
+  fish
+    ..
+    mod.rs
+  mod.rs
+```
+Fish mod.rs
+```rust
+use super::{Greeting, Color};
+
+#[derive(Debug, Clone, PartialEq, Hash)]
+pub struct Fish {
+    color: Color,
+} 
+
+impl Fish {
+    pub fn new(c: Color) -> Fish {
+        Fish {
+            color: c
+        }
+    }
+
+    pub fn color(&self) -> Color {
+        self.color
+    }
+}
+
+impl Greeting for Fish {}
+```  
