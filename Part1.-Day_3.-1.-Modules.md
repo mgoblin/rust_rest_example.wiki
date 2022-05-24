@@ -328,3 +328,5 @@ impl Greeting for Cat {
     }
 }
 ```
+
+Add to pets mod.rs
