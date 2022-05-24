@@ -335,7 +335,6 @@ pub mod animals;
 ```
 And finally animals mod.rs
 ```rust
-mod dog;
-mod cat;
-
+pub mod dog;
+pub mod cat;
 ```
