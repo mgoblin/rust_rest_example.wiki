@@ -330,3 +330,12 @@ impl Greeting for Cat {
 ```
 
 Add to pets mod.rs
+```rust
+pub mod animals;
+```
+And finally animals mod.rs
+```rust
+mod dog;
+mod cat;
+
+```
