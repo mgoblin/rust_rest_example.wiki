@@ -338,3 +338,10 @@ And finally animals mod.rs
 pub mod dog;
 pub mod cat;
 ```
+
+And now Cat and Dog can be used in main.rs like this
+```rust
+use pets::animals::dog::Dog;
+use pets::animals::cat::Cat;
+use pets::animals::cat::{WHITE, BLACK, RgbColor};
+```
