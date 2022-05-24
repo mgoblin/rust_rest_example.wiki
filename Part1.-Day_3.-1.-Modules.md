@@ -226,3 +226,19 @@ fn main() {
 }
 
 ```
+
+So far so good. Now start to implements animals module. I want to divide each animal to separate file. 
+```
+..
+pets
+  ..
+  animals
+    ..
+    cat.rs
+    dog.rs
+    mod.rs
+  fish
+    ..
+    mod.rs
+main.rs
+``` 
