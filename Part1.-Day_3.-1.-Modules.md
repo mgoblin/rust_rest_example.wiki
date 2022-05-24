@@ -203,3 +203,26 @@ impl Fish {
 
 impl Greeting for Fish {}
 ```  
+In pets mod.rs add `pub mod fish;` to make visible fish sub module.
+Now you can use fish module element in main function.
+```rust
+mod pets;
+
+use pets::{Color, Greeting};
+
+use pets::fish::Fish;
+
+fn main() {
+    let blue = Color::Blue;
+    println!("Color is {}", blue);
+
+    let red_fish = Fish::new(Color::Red);
+    let green_fish = Fish::new(Color::Green);
+    let blue_fish = Fish::new(Color::Blue);
+    println!("Its a fish {} that say {}", red_fish.color(), red_fish.greet());
+    println!("Its a fish {} that say {}", green_fish.color(), green_fish.greet());
+    println!("Its a fish {} that say {}", blue_fish.color(), blue_fish.greet());
+
+}
+
+```
