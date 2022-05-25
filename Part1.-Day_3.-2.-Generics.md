@@ -138,5 +138,34 @@ pub fn max_of<T: PartialOrd + Display>(a: T, b: T) -> T {
 ```
 
 # Generics and traits
+Trait can have generic parameters too.
+```rust
+pub trait Printable<T> {
+    fn pretty(&self, f: T) -> String;
+}
+```
+Above Prinable trait is declared with method pretty for pretty formatting to string using type T. We can implements trait for concrete T = &str and concrete type u8 like this.
+```rust
+impl Printable<&str> for u8 {
+    fn pretty(&self, f: &str) -> String {
+        format!("{} {}", f, self)
+    }
+}
+...
+let u8n: u8 = 150;
+println!("{}", u8n.pretty("unsigned byte:")); //ok, print unsigned byte: 150
+```
+But if you try with String argument then compile time error occured.
+```rust
+println!("{}", u8n.pretty(String::from("just byte:"))); // compile time error
+```
+Implementing Printable for String generic parameter fix the error.
+```rust
+impl Printable<String> for u8 {
+    fn pretty(&self, f: String) -> String {
+        format!("{} {}", f, self)
+    }
+}
+```
 
 # Where clauses
