@@ -111,7 +111,13 @@ println!("{}", non_blank(""));    // None
 
 # Type Bound
 Before this all generic types have not any bounds. T will have any type. But often type need to be bound with trait.
-Lets see method generic function max_of 
+Lets see method generic function max_of that compare two arguments and return largest one.
+```rust
+// Not comile
+pub fn max_of<T>(a: T, b: T) -> T {
+    if a > b {a} else {b}
+}
+```
 
 # Where clauses
 
