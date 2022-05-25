@@ -76,7 +76,9 @@ Enum generics are similar to struct generics. As enum generic example we impleme
 
 In Java using null is a common way of indicating that there is no value attached to a reference variable. But this way is dangerous,  application crash with unchecked NullPointerException is familiar to each Java developer. 
 
-To provide solution in Java use Optional stead of null. Scala and Rust have Option type for same reason.   
+To provide solution in Java use Optional stead of null. Scala and Rust have Option type for the same reason. Rust have not null references and this is excellent language designers decision.  
+
+Option can safely contains  
 
 # Type Bound
 
