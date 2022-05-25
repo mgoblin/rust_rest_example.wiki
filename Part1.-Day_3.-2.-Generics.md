@@ -1,7 +1,7 @@
 Generics allows to abstract over types.
 
 # Function generics
-Lets start from functions. Try to generalize function that have to arguments the same type and return tuple. 
+Lets start from functions. Try to generalize function that have two arguments the same type and return tuple. 
 
 Generic type T declared after function name. Both arguments have type T. The function knows nothing about the type T, implementing a generalized algorithm   
 ```rust
@@ -26,6 +26,8 @@ fn main() {
 ```
 
 # Struct generics
+The same idea can be applied to structs. 
+Declare Point struct with generic type T, x and y fields has type T.
 ```rust
 struct Point<T> {
   x: T,
