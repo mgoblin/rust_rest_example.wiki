@@ -110,6 +110,8 @@ println!("{}", non_blank(""));    // None
 ```
 
 # Type Bound
+Before this all generic types have not any bounds. T will have any type. But often type need to be bound with trait.
+Lets see method generic function max_of 
 
 # Where clauses
 
