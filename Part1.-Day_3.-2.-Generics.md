@@ -91,6 +91,23 @@ Absence is represented as None and presence of value is represented as Some(valu
 let x = enums::Option::Some(1); //enums is a our example module for demonstration. Rust has core::option::Option  
 let none = enums::Option::<i32>::None;
 ```
+Match support enums. It's easy to write a function that get &str and return None if its empty or contains only spaces and Some(v) if argument have non blank characters
+```rust
+fn non_blank(s: &str) -> enums::Option<String> {
+    match s.trim() {
+        "" => enums::Option::None,
+        x => enums::Option::Some(x.to_string())
+    }
+}
+
+...
+
+println!("{}", non_blank("s"));   // Some(s)
+println!("{}", non_blank(" z ")); // Some(z)
+println!("{}", non_blank("  "));  // None
+println!("{}", non_blank(""));    // None
+
+```
 
 # Type Bound
 
