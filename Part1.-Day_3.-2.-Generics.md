@@ -118,6 +118,12 @@ pub fn max_of<T>(a: T, b: T) -> T {
     if a > b {a} else {b}
 }
 ```
+Not all types have a notion of compare. How to say compiler that type should implements PartialOrd trait? The answer is `T: PartialOrd`
+```rust
+pub fn max_of<T: PartialOrd>(a: T, b: T) -> T {
+    if a > b {a} else {b}
+}
+```
 
 # Where clauses
 
