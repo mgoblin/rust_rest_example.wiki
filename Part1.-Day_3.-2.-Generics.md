@@ -78,7 +78,14 @@ In Java using null is a common way of indicating that there is no value attached
 
 To provide solution in Java use Optional stead of null. Scala and Rust have Option type for the same reason. Rust have not null references and this is excellent language designers decision.  
 
-Option can safely contains  
+Option encode the concept of a value being present or absent. 
+```rust
+pub enum Option<T> {
+    Some(T),
+    None,
+}
+```
+Absence is represented as None and presence of value is represented as Some(value). 
 
 # Type Bound
 
