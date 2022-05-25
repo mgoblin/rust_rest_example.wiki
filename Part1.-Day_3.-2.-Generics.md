@@ -72,6 +72,9 @@ pub struct Line<A, B> {
 At this code line generics is inferred as Line<u32, f64>.
 
 # Enum generics and Option type
+Enum generics are similar to struct generics.
+
+In Java using null is a common way of indicating that there is no value attached to a reference variable. But this way is dangerous,  application crash with unchecked NullPointerException is familiar to each Java developer.  
 
 # Type Bound
 
