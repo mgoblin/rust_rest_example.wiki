@@ -70,3 +70,11 @@ pub struct Line<A, B> {
     println!("{:?}", line);
 ```
 At this code line generics is inferred as Line<u32, f64>.
+
+# Enum generics and Option type
+
+# Type Bound
+
+# Where clause
+
+# Generics and traits
