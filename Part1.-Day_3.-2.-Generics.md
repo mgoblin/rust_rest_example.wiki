@@ -123,7 +123,18 @@ Not all types have a notion of compare. How to say compiler that type should imp
 pub fn max_of<T: PartialOrd>(a: T, b: T) -> T {
     if a > b {a} else {b}
 }
+
+...
+println!("{}", bounds::max_of(2, 3)); // print 3
+
 ```
+Ok, but what if i want not only compare but easy print? T should be PartialOrd and Display. No problems - bounds can be enumerated using +. 
+```rust
+use std::fmt::Display;
+
+pub fn max_of<T: PartialOrd + Display>(a: T, b: T) -> T {
+    if a > b {a} else {b}
+}
 
 # Where clauses
 
