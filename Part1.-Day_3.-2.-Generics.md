@@ -34,3 +34,18 @@ struct Point<T> {
   y: T,
 }
 ```
+Now points with u32, f64, strings and etc x, y can be instantiated.
+```rust
+mod structs;
+
+use structs::Point;
+
+fn main() {
+    let point1 = Point {x: 0, y: 10};
+    let point2 = Point {x: 15.2, y: 0.0};
+    let point3 = Point {x: String::from("zero"), y: String::from("one")};
+    println!("{:#?}", point1);
+    println!("{:#?}", point2);
+    println!("{:#?}", point3);
+}
+```
