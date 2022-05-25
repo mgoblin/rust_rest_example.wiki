@@ -49,3 +49,24 @@ fn main() {
     println!("{:#?}", point3);
 }
 ```
+Generic can have multiple parameters. For example, implement line struct with two points: start and end.
+```rust
+#[derive(Debug, Clone, PartialEq, Hash)]
+pub struct Line<A, B> {
+    pub start: Point<A>,
+    pub end: Point<B>,
+}
+
+...
+
+    let point1 = Point {x: 0, y: 10};
+    let point2 = Point {x: 15.2, y: 0.0};
+    let point3 = Point {x: String::from("zero"), y: String::from("one")};
+    println!("{:#?}", point1);
+    println!("{:#?}", point2);
+    println!("{:#?}", point3);
+
+    let line = Line {start: point1, end: point2};
+    println!("{:?}", line);
+```
+At this code line generics is inferred as Line<u32, f64>.
