@@ -9,7 +9,21 @@ pub fn tuple<T>(a: T, b: T) -> (T, T) {
     (a, b)
 }
 ```
+The concrete type T is inferred or specified explicitly when the function is called.
+```rust
+mod functions;
 
+use functions::tuple;
+
+fn main() {
+    println!("{:?}", tuple(1, 3)); // Inferred
+    println!("{:?}", tuple::<&str>("X","Y")); // Explicit
+
+    let s1 = "X";
+    let s2 = "Y";
+    println!("{:?}", tuple(s1, s2));
+}
+```
 
 # Struct generics
 ```rust
