@@ -75,6 +75,6 @@ At this code line generics is inferred as Line<u32, f64>.
 
 # Type Bound
 
-# Where clause
+# Where clauses
 
 # Generics and traits
