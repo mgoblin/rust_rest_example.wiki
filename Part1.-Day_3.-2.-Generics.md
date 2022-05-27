@@ -186,7 +186,7 @@ T: PartialOrd + Display {
 ```
 
 In contrast to the usual boundaries syntax, a where clause can describe more complex relationships between types. 
-Suppose we want declare trait OPrintable with generic T and 
+Suppose we want declare trait OPrintable with generic T and in where clause bound of Option<T> is described. That means T may be not implement Display, but Option<T> should. 
 ```rust
 pub trait OPrintable<T> where 
   crate::enums::Option<T>: Display {
