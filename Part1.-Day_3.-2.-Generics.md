@@ -193,3 +193,12 @@ pub trait OPrintable<T> where
     fn pretty(&self) -> String;
 }
 ```
+Previously Point struct was declared as 
+```rust
+#[derive(Debug, Clone, PartialEq, Hash)]
+pub struct Point<T> {
+    pub x: T,
+    pub y: T,
+}
+```
+And Point doesn't implements Display trait.
