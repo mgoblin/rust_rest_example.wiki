@@ -184,3 +184,12 @@ T: PartialOrd + Display {
     if a > b {a} else {b}
 }
 ```
+
+In contrast to the usual boundaries syntax, a where clause can describe more complex relationships between types. 
+Suppose we want declare trait OPrintable with generic T and 
+```rust
+pub trait OPrintable<T> where 
+  crate::enums::Option<T>: Display {
+    fn pretty(&self) -> String;
+}
+```
