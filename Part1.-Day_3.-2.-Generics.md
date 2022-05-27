@@ -177,4 +177,10 @@ pub fn max_of<T: PartialOrd + Display>(a: T, b: T) -> T {
     if a > b {a} else {b}
 }
 ```
-It can be rewrited as below
+It can be rewrite as below.
+```rust
+pub fn max_of<T>(a: T, b: T) -> T where 
+T: PartialOrd + Display {
+    if a > b {a} else {b}
+}
+```
