@@ -169,3 +169,12 @@ impl Printable<String> for u8 {
 ```
 
 # Where clauses
+A bound can be expressed using where clause. Let`s see the previous example. 
+```rust
+use std::fmt::Display;
+
+pub fn max_of<T: PartialOrd + Display>(a: T, b: T) -> T {
+    if a > b {a} else {b}
+}
+```
+It can be rewrited as below
