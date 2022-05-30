@@ -186,19 +186,47 @@ T: PartialOrd + Display {
 ```
 
 In contrast to the usual boundaries syntax, a where clause can describe more complex relationships between types. 
-Suppose we want declare trait OPrintable with generic T and in where clause bound of Option<T> is described. That means T may be not implement Display, but Option<T> should. 
+Suppose we want declare trait OPrintable with generic T and in where clause bound of GameMap<T> is described. That means T may be not implement Display, but GameMap<T> should. 
 ```rust
+struct GameMap<T> {
+    zero: T,
+}
+
 pub trait OPrintable<T> where 
   crate::enums::Option<T>: Display {
     fn pretty(&self) -> String;
 }
 ```
-Previously Point struct was declared as 
+Ok, we have Point and Point2 structs was declared as 
 ```rust
-#[derive(Debug, Clone, PartialEq, Hash)]
-pub struct Point<T> {
-    pub x: T,
-    pub y: T,
+#[derive(Clone)]
+pub struct Point {
+    pub x: u8,
+    pub y: u8,
+}
+
+#[derive(Clone)]
+pub struct Point2 {
+    pub x: u8,
+    pub y: u8,
+}
+
+```
+And Point and Point2 doesn't implements Display trait.
+Now implement Display for Option<Point<u8>>
+```rust
+impl Display for GameMap<Point> {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(f, "GameMap<Point>(x: {}, y: {})", self.zero.x, self.zero.y)
+    }
 }
 ```
-And Point doesn't implements Display trait.
+And implements OPrintable for Point
+```rust
+impl OPrintable<Point> for Point {
+    fn pretty(&self) -> String {
+        format!("{}", GameMap {zero: self.clone()})
+    }
+}
+```
+But if you try 
