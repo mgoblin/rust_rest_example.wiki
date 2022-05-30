@@ -229,4 +229,4 @@ impl OPrintable<Point> for Point {
     }
 }
 ```
-But if you try implements OPrintable for Point2 compilation 'the trait `std::fmt::Display` is not implemented for `GameMap<Point2>`' 
+But if you try implements OPrintable for Point2 compilation error occured 'the trait `std::fmt::Display` is not implemented for `GameMap<Point2>`' 
