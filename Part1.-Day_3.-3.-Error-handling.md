@@ -19,7 +19,7 @@ enum Result<T, E> {
 ```
 
 ## Return Result from function
-Lets start to think about 
+Lets start to think about users and function than find it in db (or another store).
 
 ```rust
 #[derive(Debug)]
@@ -37,7 +37,11 @@ impl User {
         self.name.clone()
     }
 }
-
+```
+```rust
+fn find_user(id: u64) -> Option<User> {
+  ...
+}
 ```
 
 ## Handle Result
