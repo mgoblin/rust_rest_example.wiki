@@ -3,10 +3,11 @@ Libraries should focus on producing meaningful, structured error types/variants.
 As application developers we focus on consume errors.
 
 # Panic
-Application can raise unrecoverable error using panic macro.
+Application can raise unrecoverable error using panic macro. Application after panic will close with backtrace (in Java its named stacktrace). 
 ```rust
 panic!("Panic message");
 ```
+Application can not handle panic.
 
 # core::result::Result
 
