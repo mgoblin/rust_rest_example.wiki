@@ -19,7 +19,8 @@ enum Result<T, E> {
 ```
 
 ## Return Result from function
-Lets start to 
+Lets start to think about 
+
 ```rust
 #[derive(Debug)]
 pub struct User {
