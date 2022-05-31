@@ -58,6 +58,20 @@ pub fn find_user(uid: u64) -> Result<Option<User>, FindUserError> {
 }
 ```
 
+And naive implementation 
+```rust
+if uid < 10 {
+        Err(FindUserError {message: format!("Find user error. User id {}", uid)})
+    } else if uid >= 10 && uid < 20 {
+        let uname = format!("user name {}", uid);
+        let user = User {id: uid, name: uname};
+        Ok(Some(user))
+    } else {
+        Ok(None)
+    }
+```
+Err(e) - return error e, Ok(v) - return result v. 
+
 ## Handle Result
 
 # std::error::Error
