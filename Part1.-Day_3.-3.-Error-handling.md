@@ -11,6 +11,13 @@ Application can not handle panic.
 
 # core::result::Result
 
+```rust
+enum Result<T, E> {
+    Ok(T),
+    Err(E),
+}
+```
+
 ## Return Result from function
 
 ## Handle Result
