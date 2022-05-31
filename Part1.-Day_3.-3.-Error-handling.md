@@ -19,6 +19,25 @@ enum Result<T, E> {
 ```
 
 ## Return Result from function
+Lets start to 
+```rust
+#[derive(Debug)]
+pub struct User {
+    id: u64,
+    name: String
+} 
+
+impl User {
+    pub fn id(&self) -> u64 {
+        self.id
+    }
+
+    pub fn name(&self) -> String {
+        self.name.clone()
+    }
+}
+
+```
 
 ## Handle Result
 
