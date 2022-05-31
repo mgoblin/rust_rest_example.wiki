@@ -94,6 +94,11 @@ find_user(1).expect("user search fault");
 thread 'main' panicked at 'user search fault: FindUserError { message: "Find user error. User id 1" }', day3_3_errors/src/main.rs:13:30
 ```
 ### Fallback value
+If possible to treat UserFoundError as a user not found use unwrap_or_else for mapping error on a returned result
+```rust 
+    let fallback_user = find_user(1).unwrap_or_else(|_| None);
+    println!("{:#?}", fallback_user); // falback_user is None
+```
 
 ### React to the error
 
