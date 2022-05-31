@@ -38,9 +38,22 @@ impl User {
     }
 }
 ```
+Suppose we have three cases
+1. User exists and function returns it
+2. User doesn't exists
+3. Error occurred in searching procedure
+First two cases describe as Option<User>. 
 ```rust
-fn find_user(id: u64) -> Option<User> {
-  ...
+pub fn find_user(uid: u64) -> Result<Option<User>, FindUserException> {
+    if uid < 10 {
+        Err(FindUserException {message: format!("Find user error. User id {}", uid)})
+    } else if uid >= 10 && uid < 20 {
+        let uname = format!("user name {}", uid);
+        let user = User {id: uid, name: uname};
+        Ok(Some(user))
+    } else {
+        Ok(None)
+    }
 }
 ```
 
