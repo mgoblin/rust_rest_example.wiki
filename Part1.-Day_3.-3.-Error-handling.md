@@ -43,7 +43,7 @@ Suppose we have three cases
 2. User doesn't exists
 3. Error occurred in searching procedure
 
-First two cases describe as Option<User>.
+First two cases covered by Option<User>.
 For third case declare struct
 ```rust
 pub struct FindUserError {
