@@ -42,6 +42,7 @@ Suppose we have three cases
 1. User exists and function returns it
 2. User doesn't exists
 3. Error occurred in searching procedure
+
 First two cases describe as Option<User>. 
 ```rust
 pub fn find_user(uid: u64) -> Result<Option<User>, FindUserException> {
