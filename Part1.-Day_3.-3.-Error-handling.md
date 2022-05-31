@@ -51,7 +51,7 @@ pub struct FindUserError {
 }
 ```
 
-find_user Signature will be 
+find_user signature will be 
 ```rust
 pub fn find_user(uid: u64) -> Result<Option<User>, FindUserError> {
   ...
