@@ -10,7 +10,7 @@ panic!("Panic message");
 Application can not handle panic.
 
 # core::result::Result
-
+The Result<T, E> type is an enum that has two variants - Ok(T) for successful value or Err(E) for error value
 ```rust
 enum Result<T, E> {
     Ok(T),
