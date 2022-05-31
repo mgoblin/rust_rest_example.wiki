@@ -74,6 +74,8 @@ Err(e) - return error e, Ok(v) - return result v.
 
 ## Handle Result
 ### Terminate application
+The idea is to covert application error to nonrecoverable one. This is not good way for server side applications. 
+ 
 Result has methods unwrap and expect. Unwrap return a value if no error and terminate application with panic if error returned.
 ```rust
 find_user(1).unwrap();
@@ -91,5 +93,8 @@ find_user(1).expect("user search fault");
 ```
 thread 'main' panicked at 'user search fault: FindUserError { message: "Find user error. User id 1" }', day3_3_errors/src/main.rs:13:30
 ```
+### Fallback value
+
+### React to the error
 
 # std::error::Error
