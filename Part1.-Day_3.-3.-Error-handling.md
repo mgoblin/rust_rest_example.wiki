@@ -102,4 +102,6 @@ If possible to treat UserFoundError as a user not found use unwrap_or_else for m
 
 ### React to the error
 
+## Map values and errors on Result
+
 # std::error::Error
