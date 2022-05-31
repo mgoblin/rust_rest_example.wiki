@@ -84,5 +84,12 @@ stack backtrace:
    0: rust_begin_unwind
 ....
 ```
+Expect method has argument msg for custom error message
+```rust
+find_user(1).expect("user search fault");
+```
+```
+thread 'main' panicked at 'user search fault: FindUserError { message: "Find user error. User id 1" }', day3_3_errors/src/main.rs:13:30
+```
 
 # std::error::Error
