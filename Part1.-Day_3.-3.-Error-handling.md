@@ -73,5 +73,16 @@ if uid < 10 {
 Err(e) - return error e, Ok(v) - return result v. 
 
 ## Handle Result
+### Terminate application
+Result has methods unwrap and expect. Unwrap return a value if no error and terminate application with panic if error returned.
+```rust
+find_user(1).unwrap();
+```
+```
+thread 'main' panicked at 'called `Result::unwrap()` on an `Err` value: FindUserError { message: "Find user error. User id 1" }', day3_3_errors/src/main.rs:13:30
+stack backtrace:
+   0: rust_begin_unwind
+....
+```
 
 # std::error::Error
