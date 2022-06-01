@@ -151,6 +151,6 @@ fn find_user2(uid: u64) -> Result<User, CommonError> {
  }
 ``` 
 
-## Map values and errors on Result
+## Map Result values and errors
 
 # std::error::Error
