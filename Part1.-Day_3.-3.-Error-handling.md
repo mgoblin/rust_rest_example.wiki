@@ -129,7 +129,27 @@ Or if and even if let
 
 ```
 
-### Wrap and bubble
+### Wrap and throws up
+The idea is to pass error handling to calling function. Optionally convert to more general error. Lets try to implement find_user2 function as a demo of this approach
+```rust
+fn find_user2(uid: u64) -> Result<User, CommonError> {
+    let r = find_user(uid);
+    if let Ok(Some(user)) = r {
+        if user.id() == 11 {
+            let err = CommonError { message: String::from("Access denied")};
+            Err(err) 
+        } else {
+            Ok(user)
+        }
+    } else if let Ok(None) = r {
+        let err = CommonError { message: String::from("User not found")};
+        Err(err)
+    } else {
+        let err = CommonError { message: r.unwrap_err().message};
+        Err(err)
+    }    
+ }
+``` 
 
 ## Map values and errors on Result
 
