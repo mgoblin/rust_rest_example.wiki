@@ -108,15 +108,25 @@ match find_user(1) {
   Err(e) => println!("user1 not found. The error is {:#?}", e),
 };
 ```
-Or if end even if let
+Or if and even if let
 ```rust
-if find_user(2).is_err() {
-  println!("Error");
-}
+    if find_user(2).is_err() {
+        println!("Error");
+    }
 
-if let Err(x) = find_user(2) {
-  println!("Error {:#?}", x);
-}
+    if let Err(x) = find_user(2) {
+        println!("Error {:#?}", x);
+    }
+
+    let u11 = find_user(11);
+    if u11.is_ok() && u11.ok().is_some() {
+        println!("User was found");
+    }
+
+    if let Ok(Some(u)) = find_user(12) {
+        println!("{:#?} was found", u);
+    }
+
 ```
 
 ### Wrap and bubble
