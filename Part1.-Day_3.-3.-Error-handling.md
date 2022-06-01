@@ -101,6 +101,25 @@ If possible to treat UserFoundError as a user not found use unwrap_or_else for m
 ```
 
 ### React to the error
+match could be used to react to error
+```rust
+match find_user(1) {
+  Ok(u) => println!("user1 was found:  {:#?}", u),
+  Err(e) => println!("user1 not found. The error is {:#?}", e),
+};
+```
+Or if end even if let
+```rust
+if find_user(2).is_err() {
+  println!("Error");
+}
+
+if let Err(x) = find_user(2) {
+  println!("Error {:#?}", x);
+}
+```
+
+### Wrap and bubble
 
 ## Map values and errors on Result
 
