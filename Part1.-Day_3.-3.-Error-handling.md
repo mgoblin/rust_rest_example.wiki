@@ -156,11 +156,24 @@ Try to rewrite find_user2 function in more idiomatic way.
 
 The first step is convert find_user error from FindUserError to CommonError using Result map_err method
 ```rust
-fn find_user2(uid: u64) -> Result<Option<User>, CommonError> {
+fn find_user3(uid: u64) -> Result<Option<User>, CommonError> {
   find_user(uid)
   .map_err(|e| CommonError {message: e.message})
 }
 ```
-Ok, the next step is handle None to CommonError transformation case.
+Ok, the next step is handle None to CommonError transformation case. 
+
+Function return type changes to Result<User, CommonError>. 
+
+Then add ? after map_err call. ? is propagating error operator. Its immediately return error from function.
+
+And next ok_or call. Its a Option method that return value if value is Some and Err if None. 
+```rust
+fn find_user3(uid: u64) -> Result<User, CommonError> {
+  find_user(uid)
+  .map_err(|e| CommonError {message: e.message})?
+  .ok_or(CommonError {message: String::from("User not found")})
+}
+```
 
 # std::error::Error
