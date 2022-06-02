@@ -152,5 +152,15 @@ fn find_user2(uid: u64) -> Result<User, CommonError> {
 ``` 
 
 ## Map Result values and errors
+Try to rewrite find_user2 function in more idiomatic way. 
+
+The first step is convert find_user error from FindUserError to CommonError using Result map_err method
+```rust
+fn find_user2(uid: u64) -> Result<Option<User>, CommonError> {
+  find_user(uid)
+  .map_err(|e| CommonError {message: e.message})
+}
+```
+Ok, the next step is handle None to CommonError transformation case.
 
 # std::error::Error
