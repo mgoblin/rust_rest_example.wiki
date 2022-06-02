@@ -175,5 +175,20 @@ fn find_user3(uid: u64) -> Result<User, CommonError> {
   .ok_or(CommonError {message: String::from("User not found")})
 }
 ```
+Final step is to implements access denied on id == 11. Use and_then method of Option.
+```rust
+fn find_user3(uid: u64) -> Result<User, CommonError> {
+    find_user(uid)
+    .map_err(|e| CommonError {message: e.message})?
+    .ok_or(CommonError {message: String::from("User not found")})
+    .and_then(|user| 
+        if user.id() == 11 {
+            Err(CommonError { message: String::from("Access denied")})
+        } else {
+            Ok(user)
+        }  
+    )    
+ }
+```
 
 # std::error::Error
