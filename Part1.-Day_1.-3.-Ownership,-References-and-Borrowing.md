@@ -1,1 +1,0 @@
-Please carefully read [Understanding Ownership](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html) and its nested  pages.
