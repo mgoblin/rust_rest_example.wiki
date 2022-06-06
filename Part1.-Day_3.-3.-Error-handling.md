@@ -229,5 +229,26 @@ pub fn e_find_user(uid: u64) -> Result<Option<User>, FindUserError> {
 }
 ``` 
 
+Now we declare CommonError as a enum.
+```rust
+#[derive(Debug)]
+pub enum CommonError {
+    Find(FindUserError),
+    UserNotExists(String),
+    AccessDenied
+}
+
+
+impl Display for CommonError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            CommonError::Find(ref e) => write!(f, "{}", e),
+            CommonError::UserNotExists(s) => write!(f, "{}", s),
+            CommonError::AccessDenied => write!(f, "Access denied"),
+        }
+    }
+}
+```
+
 # Summary
  
