@@ -249,6 +249,18 @@ impl Display for CommonError {
     }
 }
 ```
+Error trait has really useful method for wrapping another errors - source and we can implemented it for CommonError as below
+```rust
+impl Error for CommonError {
+    fn source(&self) -> Option<&(dyn Error + 'static)> {
+        match self {
+            CommonError::Find(ref e) => Some(e),
+            CommonError::UserNotExists(_) => None,
+            CommonError::AccessDenied => None
+        }
+    }
+}
+```
 
 # Summary
  
