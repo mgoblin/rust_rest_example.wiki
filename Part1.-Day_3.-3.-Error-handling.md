@@ -261,6 +261,38 @@ impl Error for CommonError {
     }
 }
 ```
+For the CommonError::Find it returns FindUserError wrapped instance.
+
+```rust
+pub fn e_find_user2(uid: u64) -> Result<User, CommonError> {
+    e_find_user(uid)
+    .map_err(CommonError::Find)?
+    .ok_or_else(|| CommonError::UserNotExists(format!("User with id {} not found", uid)))
+    .and_then(|user| 
+        if user.id() == 11 {
+            Err(CommonError::AccessDenied)
+        } else {
+            Ok(user)
+        }  
+    )   
+ }
+...
+
+fn main() {
+    if let Err(err) = e_find_user2(1) {
+        println!("{}. Source: {:?}", err, err.source());
+    }
+
+    if let Err(err) = e_find_user2(11){
+        println!("{}. Source: {:?}", err, err.source());
+    }
+
+    if let Err(err) = e_find_user2(20) { 
+        println!("{}. Source: {:?}", err, err.source());
+    }
+}
+```
+
 
 # Summary
  
