@@ -192,3 +192,7 @@ fn find_user3(uid: u64) -> Result<User, CommonError> {
 ```
 
 # std::error::Error
+In previous error wrapping example we really dont wrap error, but create more common one.
+
+Rust have trait std::error::Error for wrapping errors and make chain of errors.
+ 
