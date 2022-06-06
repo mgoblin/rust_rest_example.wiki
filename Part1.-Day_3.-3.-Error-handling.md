@@ -195,7 +195,39 @@ fn find_user3(uid: u64) -> Result<User, CommonError> {
 In previous error wrapping example we really dont wrap error, but create more common one.
 
 Rust have trait std::error::Error for wrapping errors and make chain of errors. Structs that implements Error should implements Display too.
-Lets start to rewrite previous example. 
+Lets start to rewrite previous example. FindUserError now should implements Display and Error traits.
+```rust
+use std::{error::Error, fmt::Display};
+use crate::common::User;
+
+#[derive(Debug)]
+pub struct FindUserError {
+    pub message: String,
+}
+
+impl Display for FindUserError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(f, "FindUserError(message: {})", self.message)    
+    }
+}
+
+impl Error for FindUserError {}
+
+```
+Now we can repeat function find_user, but with name e_find_user. Rename was made only for easy using both find_user and e_find_user in the same main.rs file.
+```rust
+pub fn e_find_user(uid: u64) -> Result<Option<User>, FindUserError> {
+    if uid < 10 {
+        Err(FindUserError {message: format!("Find user error. User id {}", uid)})
+    } else if (10..20).contains(&uid) {
+        let uname = format!("user name {}", uid);
+        let user = User::new(uid, &uname[..]);
+        Ok(Some(user))
+    } else {
+        Ok(None)
+    }
+}
+``` 
 
 # Summary
  
